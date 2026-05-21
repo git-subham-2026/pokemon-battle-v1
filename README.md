@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pokemon Battle V1
 
 A terminal-based Pokemon battle game made with Python using Object-Oriented Programming (OOP).
